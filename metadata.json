@@ -1,0 +1,6 @@
+{
+  "name": "Noel Wheel",
+  "description": "A refined Secret Santa spin wheel with lifelike physics, animated celebrations, and synthesized holiday sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
